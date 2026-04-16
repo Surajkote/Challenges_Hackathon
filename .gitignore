@@ -1,0 +1,16 @@
+# Environments
+.env
+.env.*
+venv/
+env/
+__pycache__/
+*.pyc
+
+# IDEs and Tools
+.vscode/
+.idea/
+.DS_Store
+
+# Output
+output.txt
+results_detailed.json
